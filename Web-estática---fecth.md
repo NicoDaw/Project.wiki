@@ -106,7 +106,7 @@ En este caso, los datos recibidos incluyen información sobre los precios de la 
 ## Verbos
 
 1.  **GET**: Este método se utiliza para **recuperar recursos de un servidor**. La solicitud GET no tiene cuerpo de solicitud y se utiliza para obtener información del servidor.
-All your files and folders are presented as a tree in the file explorer. You can switch from one to another by clicking a file in the tree.
+e.
 
 	    fetch('https://jsonplaceholder.typicode.com/posts') .then(response =>  	response.json()) .then(data =>  console.log(data));
 
