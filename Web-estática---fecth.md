@@ -83,7 +83,7 @@ La función `fetch()` también acepta un segundo parámetro que es un objeto de 
 	    .then(data => console.log(data))
 	    .catch(error => console.error(error));
 	    
-## Un ejemplo de cómo puedes utilizar el método `fetch` de JavaScript para recoger datos de una API externa:
+## Un ejemplo de cómo puedes utilizar el método `fetch` para recoger datos de una API externa:
 
 Vamos a recoger información sobre precios de la gasolina utilizando la API pública de precios de combustibles de España: 
 
