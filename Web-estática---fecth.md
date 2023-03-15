@@ -82,7 +82,7 @@ La función `fetch()` también acepta un segundo parámetro que es un objeto de 
 	    .then(data => console.log(data))
 	    .catch(error => console.error(error));
 
-## Verbs
+## Verbos
 
 1.  **GET**: Este método se utiliza para **recuperar recursos de un servidor**. La solicitud GET no tiene cuerpo de solicitud y se utiliza para obtener información del servidor.
 All your files and folders are presented as a tree in the file explorer. You can switch from one to another by clicking a file in the tree.
@@ -171,7 +171,7 @@ Ejemplo:
 	      .then(data => console.log(data))
 	      .catch(error => console.log(error));
 
-## "promise" o promesa 
+## "Promise" o promesa 
 En JavaScript, un "promise" o promesa es un objeto que representa la eventual finalización (o falla) de una operación asíncrona y que se utiliza para manejar la asincronía en el código.
 
 Un promise tiene tres estados posibles:
