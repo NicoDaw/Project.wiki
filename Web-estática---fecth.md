@@ -18,6 +18,7 @@ La sintaxis básica de la función `fetch()` es la siguiente:
 Aquí, `url` es la dirección del recurso de red que se desea obtener, y la función `fetch()` devuelve una promesa que resuelve en un objeto de respuesta. A continuación, se utilizan los métodos `.then()` y `.catch()` para manejar la **promesa** y obtener los datos del recurso.
 
 La función `fetch()` también acepta un segundo parámetro que es un objeto de opciones con diversas configuraciones, como el método HTTP a utilizar, encabezados personalizados, etc.
+
 ## Funcionamiento del fetch:
 
 1.  fetch(): Esta es la función principal del fetch y se utiliza para enviar solicitudes HTTP a una URL y recibir la respuesta en formato de objeto Response.
@@ -81,6 +82,26 @@ La función `fetch()` también acepta un segundo parámetro que es un objeto de 
 	    .then(response => response.json())
 	    .then(data => console.log(data))
 	    .catch(error => console.error(error));
+	    
+## Un ejemplo de cómo puedes utilizar el método `fetch` de JavaScript para recoger datos de una API externa:
+
+Vamos a recoger información sobre precios de la gasolina utilizando la API pública de precios de combustibles de España: 
+
+    fetch('https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/')
+      .then(response => response.json())
+      .then(data => {
+        console.log(data);
+        // Aquí puedes utilizar los datos recibidos para hacer lo que necesites
+      })
+      .catch(error => {
+        console.error('Ha ocurrido un error:', error);
+      });
+
+Simplemente hacemos una petición HTTP GET a la URL `https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/` que devuelve los datos de precios de la gasolina en formato JSON.
+
+Una vez que se recibe la respuesta del servidor, utilizamos el método `json()` para convertir los datos recibidos en formato JSON a un objeto JavaScript. Después, podemos utilizar los datos recibidos en la función `then` para hacer lo que necesitemos con ellos.
+
+En este caso, los datos recibidos incluyen información sobre los precios de la gasolina en distintas estaciones de servicio de España, así como detalles sobre la ubicación de cada estación. Por lo tanto, podrías utilizar esta información para mostrar los precios de la gasolina en una determinada ubicación, por ejemplo.
 
 ## Verbos
 
@@ -200,4 +221,5 @@ Ejemplo:
     getTodos()
       .then(data => console.log(data))
       .catch(error => console.log(error));
+
 
