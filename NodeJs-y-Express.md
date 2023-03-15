@@ -127,7 +127,7 @@ function logger(req, res, next) {
 }
 
 //Middlewares
-app.use(express.josn());
+app.use(express.json());
 app.use(logger);
 
 ```
@@ -173,7 +173,7 @@ app.get('/usuario/1', function (req, res) {
     3. All: con este método, podremos ejecutar una funcionalidad para todas las rutas que conincidan con el primer parámetro del método en su path. Como en el middleware, debremos especificar si una vez ejecutado el código de la función, continuamos con la ruta escrita. De este modo podemos controlar todas las rutas que provengan del mismo path:
 
 ```javascript
-app.all('/users', function (req, res, next) {
+app.all('/usuario', function (req, res, next) {
   console.log('Accessing to users');
   next();
 })
@@ -194,7 +194,7 @@ En este ejemplo, tanto si accedemos al usuario con id 1, como si actualizamos lo
 Para acceder a parámetros de una ruta, deberemos utilizar el parámetro **req** y acceder a paramos y el nombre del path. Por ejemplo, si tenemos la url "localhost:3000/users/1" porque queremos acceder al id número 1 que corresponda a un usuario, debremos hacer un **req.params.id**:
 
 ```javascript
-app.get('/usuario/1', function (req, res) {
+app.get('/usuario/:id', function (req, res) {
     res.send(`This is the user id ${req.params.id}`);
 })
 ```
